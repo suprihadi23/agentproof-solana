@@ -1,0 +1,16 @@
+[package]
+name = "agentproof-solana"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.84.0"
+description = "AgentProof reputation registry on Solana (devnet) - native program, no Anchor"
+license = "MIT"
+
+[lib]
+crate-type = ["cdylib", "lib"]
+
+[dependencies]
+solana-program = "=2.2.1"
+
+[features]
+no-entrypoint = []
