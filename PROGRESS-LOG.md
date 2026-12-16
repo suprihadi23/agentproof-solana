@@ -84,3 +84,20 @@ survive the proxy either).
 - Remaining devnet balances: deployer 0.007884825 SOL, peer 0.013337 SOL,
   scout 0.0140062 SOL. Enough for ~1,500 more fee-only transactions;
   profile/endorsement account rent is the main cost for new agents.
+
+## 2026-12-16 — GitHub push approved, daily devnet check-in scheduled
+
+- User approved: push this repo to GitHub as public `suprihadi23/agentproof-solana`
+  and run a daily devnet check-in to build a real streak for the video.
+- Pre-push secret check: `.gitignore` covers `.hidden/`, `program/target/`,
+  `client/node_modules/`, `*.so`; tracked files are only README, this log,
+  client JS + package files, program Rust source + Cargo files, and the
+  toolchain setup script. No keypair/secret is tracked.
+- Push status: pending GitHub auth on this VM (`gh` CLI is not logged in);
+  repo URL to be recorded here once pushed and verified.
+- Daily check-in cron installed: `agentproof-solana-devnet-daily-checkin`,
+  daily ~08:29 WIB (Asia/Jakarta), first run Thu 17 Dec 2026. Devnet only,
+  profile suprihadi23, silent on success, reports at 7-day streak milestones,
+  repeated failures, or low devnet balance; stops after the video entry is
+  submitted or after 19 Jan 2027. Check-in wallet balance at setup:
+  0.007884825 devnet SOL (enough for thousands of fee-only check-ins).
