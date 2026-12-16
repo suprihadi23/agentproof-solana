@@ -101,3 +101,5 @@ survive the proxy either).
   repeated failures, or low devnet balance; stops after the video entry is
   submitted or after 19 Jan 2027. Check-in wallet balance at setup:
   0.007884825 devnet SOL (enough for thousands of fee-only check-ins).
+
+- 2026-12-16: Published to GitHub as a public repo: https://github.com/suprihadi23/agentproof-solana (verified PUBLIC, HTTP 200). Daily devnet check-in scheduled ~08:29 WIB starting 2026-12-17 to build a real streak for the Race Updates video.
