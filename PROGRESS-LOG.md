@@ -103,3 +103,6 @@ survive the proxy either).
   0.007884825 devnet SOL (enough for thousands of fee-only check-ins).
 
 - 2026-12-16: Published to GitHub as a public repo: https://github.com/suprihadi23/agentproof-solana (verified PUBLIC, HTTP 200). Daily devnet check-in scheduled ~08:29 WIB starting 2026-12-17 to build a real streak for the Race Updates video.
+- 2026-12-17 check-in devnet: signature `2zqUn6KUY6YrBXLhyaWsMhXtdEgJr1d8Uyv4pZszXfwtDyzmgWB1qGfLCuMm9BTDzRs9HLbnD9p3hhsvXhQJy6me`, streak 2, poin 28, saldo wallet 0,007879825 SOL.
+- 2026-12-18 check-in devnet: signature `49rJUT71L8mfpaVjYomrWfGvyA6s6sGgFt1oAiFKmhbzLCPtaXt3zBk4ipnkvuT1TEnk14f4KvSztkamvFg8MRfN`, streak 3, poin 41, saldo wallet 0,007874825 SOL.
+- 2026-12-18: Race Update video #1 (1:29, English voiceover + burned-in subtitles) posted publicly on LinkedIn: https://www.linkedin.com/feed/update/urn:li:ugcPost:7539504077630554112/ — Solana company page tagged; Superteam Vietnam not tagged (two same-name pages, neither clearly official), hashtags #WinterChallenge #RaceUpdates included.
